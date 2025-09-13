@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تحليل المباريات - نسخة مشابهة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#040405;
+      --card:#0b0b0d;
+      --muted:#bdbdbd;
+      --accent:#5b4bff;
+      --white:#ffffff;
+      --radius:16px;
+      --maxw:900px;
+      font-family: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#030305 0%, #07070a 100%);
+      color:var(--white);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 20px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:36px 36px;
+      box-shadow: 0 10px 30px rgba(6,6,8,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+    }
+    .header{
+      font-size:28px;
+      line-height:1.25;
+      font-weight:700;
+      margin-bottom:28px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:16px;
+      margin-bottom:22px;
+      max-width:72%;
+    }
+    .features{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      margin-top:6px;
+    }
+    .feature{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .check{
+      width:40px;
+      height:40px;
+      min-width:40px;
+      border-radius:10px;
+      background:linear-gradient(135deg, rgba(91,75,255,0.18), rgba(91,75,255,0.12));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow: 0 6px 18px rgba(91,75,255,0.12);
+    }
+    .check svg{filter:drop-shadow(0 4px 12px rgba(91,75,255,0.12));}
+    .feature-text{
+      font-size:20px;
+      font-weight:600;
+    }
+    .small{
+      font-size:14px;
+      color:var(--muted);
+      margin-top:10px;
+    }
+    .actions{
+      margin-top:26px;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      padding:12px 18px;
+      border-radius:12px;
+      font-weight:700;
+      cursor:pointer;
+      border:0;
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent), #7b68ff);
+      color:var(--white);
+      box-shadow: 0 8px 24px rgba(91,75,255,0.18);
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    @media (max-width:600px){
+      .header{font-size:22px}
+      .feature-text{font-size:18px}
+      .sub{max-width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <h1 class="header">باشتراك محلل المباريات ستحصل على تحليلات احترافية عندما تكون الحاجة أكبر.</h1>
+    <p class="sub">تحليلات متقدمة قبل المباريات، تحليل وقت الاستراحة، وتغطية شامل لمئات الدوريات — كل ذلك بطريقة واضحة وسهلة القراءة.</p>
+
+    <div class="features" aria-hidden="false">
+      <div class="feature">
+        <div class="check" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <path d="M20 6L9 17L4 12" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="feature-text">توقعات نتيجة قبل المباراة (Pre-match outcome forecasts)</div>
+      </div>
+
+      <div class="feature">
+        <div class="check" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <path d="M20 6L9 17L4 12" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="feature-text">استخدام غير محدود عبر أكثر من 180 دوري (Unlimited use across 180 leagues)</div>
+      </div>
+
+      <div class="feature">
+        <div class="check" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <path d="M20 6L9 17L4 12" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="feature-text">تحليل وقت الاستراحة (Halftime match analysis)</div>
+      </div>
+    </div>
+
+    <p class="small">هذه الصفحة جاهزة للتحميل والاستضافة على مواقع مجانية مثل GitHub Pages، Netlify أو Vercel.</p>
+
+    <div class="actions">
+      <button class="btn btn-primary">جرّب الآن - مجاني</button>
+      <button class="btn btn-ghost">تعلم كيفية الاستضافة</button>
+    </div>
+  </div>
+</body>
+</html>
